@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   contents: write
 
 jobs:
@@ -29,6 +30,8 @@ jobs:
         run: ruby bin/generate_weekly_post.rb
 
       - name: Commit + push if a post was created
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -e
           git config user.name 'aakash-bot'
@@ -50,8 +53,17 @@ jobs:
           fi
           git commit -m "Add weekly post: ${title:-untitled}"
           # Rebase on top of any concurrent pushes to avoid race conditions
+          pushed=false
           for i in 1 2 3; do
-            git pull --rebase --autostash origin main && git push && break
+            if git pull --rebase --autostash origin main && git push; then
+              pushed=true
+              break
+            fi
             echo "Push attempt $i failed, retrying in 3s…"
             sleep 3
           done
+          if [ "$pushed" != true ]; then
+            echo "Failed to push generated post after 3 attempts."
+            exit 1
+          fi
+          gh workflow run deploy-astro.yml --ref main
