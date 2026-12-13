@@ -3,7 +3,7 @@ title: "When feature flags fail: a production story of hidden coupling in an AI 
 date: 2026-11-22 19:59:54 +0000
 categories: ["Product"]
 tags: [ai, feature flags, deployment, site reliability, python]
-image_url: "/public/assets/blog/2026-11-22-when-feature-flags-fail-a-production-story-of-hidden-coupling-in-an-ai.jpg"
+image_url: "/assets/blog/2026-11-22-when-feature-flags-fail-a-production-story-of-hidden-coupling-in-an-ai.jpg"
 excerpt: "I recount a 30‑percent outage caused by a mis‑managed feature flag, show how shared state created hidden coupling, and share a refactor that restored reliability."
 ---
 

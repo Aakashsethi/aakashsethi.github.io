@@ -3,7 +3,7 @@ title: "Why AI resume parsers are quietly narrowing hiring diversity"
 date: 2026-10-25 16:52:53 +0000
 categories: ["Society & Tech"]
 tags: [ai, hiring, bias, resume parsing, diversity, human in the loop]
-image_url: "/public/assets/blog/2026-10-25-why-ai-resume-parsers-are-quietly-narrowing-hiring-diversity.jpg"
+image_url: "/assets/blog/2026-10-25-why-ai-resume-parsers-are-quietly-narrowing-hiring-diversity.jpg"
 excerpt: "I show how a single parsing rule can drop qualified candidates, how feedback loops amplify bias, and what a six‑step human‑in‑the‑loop fix looks like for any hiring team."
 ---
 

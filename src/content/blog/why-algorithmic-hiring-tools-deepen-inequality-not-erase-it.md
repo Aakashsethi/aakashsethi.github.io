@@ -3,7 +3,7 @@ title: "Why algorithmic hiring tools deepen inequality, not erase it"
 date: 2026-09-13 16:40:58 +0000
 categories: ["Society & Tech"]
 tags: [algorithmic bias, hiring, ai ethics, society, tech policy, data engineering]
-image_url: "/public/assets/blog/2026-09-13-why-algorithmic-hiring-tools-deepen-inequality-not-erase-it.jpg"
+image_url: "/assets/blog/2026-09-13-why-algorithmic-hiring-tools-deepen-inequality-not-erase-it.jpg"
 excerpt: "I show how the design choices in hiring AI—data selection, model framing, and feedback loops—systematically favor privileged groups, and I outline concrete steps engineers can take this week to audit and mitigate bias."
 ---
 

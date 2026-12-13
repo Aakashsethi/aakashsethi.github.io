@@ -3,7 +3,7 @@ title: "Why feature store design dominates latency in production ML services"
 date: 2026-11-29 20:59:31 +0000
 categories: ["AI Engineering"]
 tags: [ai engineering, feature stores, latency, ml ops, production systems]
-image_url: "/public/assets/blog/2026-11-29-why-feature-store-design-dominates-latency-in-production-ml-services.jpg"
+image_url: "/assets/blog/2026-11-29-why-feature-store-design-dominates-latency-in-production-ml-services.jpg"
 excerpt: "I show how a mis‑engineered feature store caused a 300 ms latency spike in a fraud‑detection API and walk through concrete patterns that cut latency by up to half, with a checklist you can apply this week."
 ---
 

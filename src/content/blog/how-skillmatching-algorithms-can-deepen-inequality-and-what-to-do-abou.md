@@ -3,7 +3,7 @@ title: "How skill‑matching algorithms can deepen inequality and what to do abo
 date: 2026-10-11 17:49:24 +0000
 categories: ["Society & Tech"]
 tags: [society, technology, algorithmic bias, career platforms, data ethics, ai]
-image_url: "/public/assets/blog/2026-10-11-how-skillmatching-algorithms-can-deepen-inequality-and-what-to-do-abou.jpg"
+image_url: "/assets/blog/2026-10-11-how-skillmatching-algorithms-can-deepen-inequality-and-what-to-do-abou.jpg"
 excerpt: "I examine a real bug in a career‑mobility platform, show how data and model choices amplify socioeconomic gaps, and give a concrete audit checklist for tech leaders."
 ---
 

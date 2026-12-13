@@ -3,7 +3,7 @@ title: "When feature toggles become hidden technical debt in fintech products"
 date: 2026-12-06 20:58:52 +0000
 categories: ["Product"]
 tags: [feature toggles, technical debt, fintech, product management, software architecture]
-image_url: "/public/assets/blog/2026-12-06-when-feature-toggles-become-hidden-technical-debt-in-fintech-products.jpg"
+image_url: "/assets/blog/2026-12-06-when-feature-toggles-become-hidden-technical-debt-in-fintech-products.jpg"
 excerpt: "I recount a six‑month saga where a single stale flag caused a 27 percent latency spike, and I lay out a disciplined approach to keep toggles useful without turning them into debt."
 ---
 

@@ -3,7 +3,7 @@ title: "Why feature‑store latency matters more than model versioning in produc
 date: 2026-09-27 17:19:44 +0000
 categories: ["AI Engineering"]
 tags: [ai engineering, feature stores, latency, mlops, production systems]
-image_url: "/public/assets/blog/2026-09-27-why-featurestore-latency-matters-more-than-model-versioning-in-product.jpg"
+image_url: "/assets/blog/2026-09-27-why-featurestore-latency-matters-more-than-model-versioning-in-product.jpg"
 excerpt: "I recount a midnight alert that exposed a hidden latency bug, explain how feature‑store latency silently degrades model performance, and give three concrete steps to audit and fix it this week."
 ---
 

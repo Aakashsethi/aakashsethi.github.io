@@ -3,7 +3,7 @@ title: "Why internal mobility data beats a degree when I plan my next promotion"
 date: 2026-10-04 17:07:59 +0000
 categories: ["Career"]
 tags: [career, software engineering, internal mobility, data-driven, promotion, skill-based]
-image_url: "/public/assets/blog/2026-10-04-why-internal-mobility-data-beats-a-degree-when-i-plan-my-next-promotio.jpg"
+image_url: "/assets/blog/2026-10-04-why-internal-mobility-data-beats-a-degree-when-i-plan-my-next-promotio.jpg"
 excerpt: "I show how tracking internal mobility metrics lets a software engineer engineer a promotion faster than relying on a degree."
 ---
 
