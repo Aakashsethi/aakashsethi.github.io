@@ -519,6 +519,11 @@ section { padding: 0 0 var(--sp-24); }
   object-fit: cover;
   transition: transform 250ms ease;
 }
+.personal-image--illustration img {
+  object-fit: contain;
+  transform: none;
+}
+.personal-image--illustration:hover img { transform: none; }
 .personal-image:hover img { transform: scale(1.035); }
 .personal-image:focus-visible {
   outline: 2px solid var(--signal-500);
