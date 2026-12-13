@@ -455,7 +455,7 @@ section { padding: 0 0 var(--sp-24); }
 .personal-mosaic {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
-  grid-auto-rows: minmax(230px, auto);
+  grid-auto-rows: minmax(220px, auto);
   gap: var(--sp-4);
 }
 .personal-story {
@@ -469,11 +469,16 @@ section { padding: 0 0 var(--sp-24); }
   flex-direction: column;
   justify-content: flex-end;
 }
-.personal-story--wide { grid-column: span 8; }
+.personal-story--wide,
+.personal-image--wide { grid-column: span 8; }
 .personal-story--kitchen {
+  grid-column: span 4;
+  min-height: 220px;
   color: var(--ink-50);
   border-color: transparent;
-  background: linear-gradient(135deg, #342319 0%, #17191c 100%);
+  background:
+    radial-gradient(ellipse at 90% 15%, rgba(221, 161, 98, 0.3), transparent 34%),
+    linear-gradient(145deg, #453326 0%, #1d2022 78%);
 }
 .personal-story .eyebrow {
   color: var(--signal-600);
@@ -485,7 +490,7 @@ section { padding: 0 0 var(--sp-24); }
 .personal-story h3 {
   margin: var(--sp-3) 0 var(--sp-2);
   font-family: var(--font-editorial);
-  font-size: clamp(24px, 3vw, 34px);
+  font-size: clamp(22px, 2.6vw, 30px);
   font-weight: 500;
   letter-spacing: -0.025em;
   line-height: 1.12;
@@ -494,7 +499,7 @@ section { padding: 0 0 var(--sp-24); }
   max-width: 44ch;
   margin: 0;
   color: var(--fg-muted);
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.6;
 }
 .personal-story--kitchen p { color: rgba(246,246,244,0.78); }
@@ -511,6 +516,11 @@ section { padding: 0 0 var(--sp-24); }
   color: inherit;
   cursor: zoom-in;
 }
+.personal-image--wide { grid-column: span 8; }
+.personal-image--illustration {
+  min-height: 300px;
+  background: linear-gradient(135deg, #f4eee3, #e4ece7);
+}
 .personal-image img {
   position: absolute;
   inset: 0;
@@ -519,12 +529,13 @@ section { padding: 0 0 var(--sp-24); }
   object-fit: cover;
   transition: transform 250ms ease;
 }
+.personal-image:hover img { transform: scale(1.035); }
 .personal-image--illustration img {
   object-fit: contain;
+  object-position: top center;
   transform: none;
 }
 .personal-image--illustration:hover img { transform: none; }
-.personal-image:hover img { transform: scale(1.035); }
 .personal-image:focus-visible {
   outline: 2px solid var(--signal-500);
   outline-offset: 3px;
@@ -543,6 +554,27 @@ section { padding: 0 0 var(--sp-24); }
   font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+.personal-image-caption strong {
+  max-width: 32ch;
+  font-family: var(--font-editorial);
+  font-size: clamp(19px, 2.2vw, 25px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-transform: none;
+}
+.personal-image--illustration .personal-image-caption {
+  padding-top: 56px;
+  background: linear-gradient(transparent, rgba(20, 25, 28, 0.9));
+}
+.personal-image--illustration .personal-image-caption span {
+  max-width: 48ch;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 1.45;
+  text-transform: none;
 }
 .personal-image-caption span + span { opacity: 0.7; }
 .personal-lightbox-caption { padding: var(--sp-4) var(--sp-5); color: var(--ink-50); }
@@ -1247,12 +1279,20 @@ html, body { overflow-x: hidden; }
   /* Culinary hero */
   .culinary-hero { grid-template-columns: 1fr !important; }
   .recipe-grid { grid-template-columns: 1fr !important; }
-  .personal-mosaic { grid-template-columns: 1fr; grid-auto-rows: auto; }
+  .personal-mosaic {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    gap: var(--sp-3);
+  }
   .personal-story,
   .personal-story--wide,
-  .personal-image { grid-column: span 1; }
-  .personal-story { min-height: 210px; }
-  .personal-image { min-height: 250px; }
+  .personal-image,
+  .personal-image--wide { grid-column: span 1; }
+  .personal-story { min-height: 0; padding: 22px; }
+  .personal-story h3 { font-size: 25px; }
+  .personal-story p { font-size: 15px; }
+  .personal-image { min-height: 220px; }
+  .personal-image--illustration { min-height: 270px; }
 
   /* Photo masonry → single column */
   .photo-mason {
