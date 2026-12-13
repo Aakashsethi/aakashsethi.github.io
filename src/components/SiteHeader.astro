@@ -10,6 +10,7 @@ const tabs = [
   { id: 'work', label: 'Work', href: '/#work', active: isHome && Astro.url.hash === '#work' },
   { id: 'blog', label: 'Writing', href: '/blog/', active: isBlog },
   { id: 'about', label: 'About', href: '/#about', active: isHome && Astro.url.hash === '#about' },
+  { id: 'personal', label: 'Beyond work', href: '/#personal', active: isHome && Astro.url.hash === '#personal' },
 ];
 ---
 <header class="site-header">
@@ -28,6 +29,7 @@ const tabs = [
   <div class="mobile-nav">
     <button class="mobile-nav-close" data-nav-close aria-label="Close menu">✕</button>
     <div class="mobile-nav-wordmark">AAKASH SETHI</div>
+    <p class="mobile-nav-note">Engineer by trade. Baker, national-level artistic gymnast, state swimmer, and table tennis player by nature.</p>
     {tabs.map((t) => (
       <a href={t.href} class={t.active ? 'mobile-nav-active' : ''}>{t.label}</a>
     ))}
@@ -40,10 +42,19 @@ const tabs = [
     const open = document.querySelector('[data-nav-open]');
     const close = document.querySelector('[data-nav-close]');
     if (!overlay || !open || !close) return;
-    const show = () => { overlay.classList.add('is-open'); document.body.style.overflow = 'hidden'; };
-    const hide = () => { overlay.classList.remove('is-open'); document.body.style.overflow = ''; };
+    const show = () => {
+      overlay.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      close.focus();
+    };
+    const hide = () => {
+      overlay.classList.remove('is-open');
+      document.body.style.overflow = '';
+      open.focus();
+    };
     open.addEventListener('click', show);
     close.addEventListener('click', hide);
+    overlay.querySelectorAll('a').forEach((link) => link.addEventListener('click', hide));
     overlay.addEventListener('click', (e) => { if (e.target === overlay) hide(); });
     window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && overlay.classList.contains('is-open')) hide(); });
   })();

@@ -4,6 +4,7 @@ import { About } from './About.jsx';
 import { Contact } from './Contact.jsx';
 import { Education } from './Education.jsx';
 import { Hero, StatStrip } from './Hero.jsx';
+import { Hobbies } from './Hobbies.jsx';
 import { Problems, TrustBar } from './HomeSections.jsx';
 import { Journey } from './Journey.jsx';
 import { LinkedInFeed } from './LinkedInFeed.jsx';
@@ -26,6 +27,7 @@ const PAGE_TO_HASH = {
   contact:   'contact',
   scheduler: 'scheduler',
   journey:   'journey',
+  personal:  'personal',
 };
 
 // Reverse: hash fragment → internal page id
@@ -83,6 +85,7 @@ function App() {
         {page === 'linkedin'    && <LinkedInFeed />}
         {page === 'education'   && <Education onOpen={setOpenProj} />}
         {page === 'about'       && <About />}
+        {page === 'personal'    && <Hobbies />}
         {page === 'contact'     && <Contact />}
         {page === 'scheduler'   && <Scheduler />}
         {page === 'journey'     && <Journey />}
