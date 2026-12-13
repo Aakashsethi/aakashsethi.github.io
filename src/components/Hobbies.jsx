@@ -3,20 +3,14 @@ import { useState } from 'react';
 
 const MOMENTS = [
   {
-    type: 'story',
-    id: 'kitchen',
-    layout: 'personal-story--wide personal-story--kitchen',
-    eyebrow: 'IN THE KITCHEN',
-    title: 'Croissants and South Asian cooking',
-    body: 'Croissants are one of the things I bake particularly well. I also love cooking across South Asian cuisines.',
-  },
-  {
     type: 'photo',
     id: 'sports',
     src: '/assets/photos/sport-in-motion.svg',
     label: 'An original illustration of gymnastics, swimming and table tennis',
     location: 'In motion',
-    layout: 'personal-story--wide personal-image--illustration',
+    title: 'A little of each',
+    body: 'I loved gymnastics enough to compete nationally, found my rhythm in the 200m backstroke and 800m freestyle, and always had room for a table-tennis rally.',
+    layout: 'personal-image--wide personal-image--illustration',
   },
   {
     type: 'photo',
@@ -27,17 +21,11 @@ const MOMENTS = [
   },
   {
     type: 'story',
-    id: 'sports-story',
-    eyebrow: 'MOVING',
-    title: 'A few different ways to move',
-    body: 'I trained nationally in artistic gymnastics, swam the 200m backstroke and 800m freestyle at state level, and played table tennis too. They were all just different ways I liked spending my time.',
-  },
-  {
-    type: 'story',
-    id: 'south-asian-cooking',
-    eyebrow: 'COOKING',
+    id: 'kitchen',
+    layout: 'personal-story--kitchen',
+    eyebrow: 'IN THE KITCHEN',
     title: 'Cook by feel',
-    body: 'I’m a natural cook, and South Asian cuisines are where I most love to explore and experiment.',
+    body: 'Croissants are a happy place; South Asian cuisines are where I love to cook by feel.',
   },
   {
     type: 'photo',
@@ -59,6 +47,7 @@ const MOMENTS = [
     src: '/assets/photos/forest-overlook.jpg',
     label: 'A ridge line in the New Jersey Highlands',
     location: 'New Jersey Highlands',
+    layout: 'personal-image--wide',
   },
   {
     type: 'photo',
@@ -93,8 +82,10 @@ function Hobbies() {
           >
             <img src={item.src} alt={item.label} />
             <span className="personal-image-caption">
-              <span>{item.label}</span>
-              <span>{item.location}</span>
+              {item.title && <strong>{item.title}</strong>}
+              {item.body && <span>{item.body}</span>}
+              {!item.body && <span>{item.label}</span>}
+              {!item.body && <span>{item.location}</span>}
             </span>
           </button>
         ) : (

@@ -49,10 +49,5 @@
     <path d="M1023 108c-9-13-18-19-30-21" fill="none" stroke="#d27d5c" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
   </g>
 
-  <g fill="#4a5558" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">
-    <text x="210" y="431" text-anchor="middle">GYMNASTICS</text>
-    <text x="591" y="431" text-anchor="middle">SWIMMING</text>
-    <text x="935" y="431" text-anchor="middle">TABLE TENNIS</text>
-  </g>
   <path d="M392 220c24-22 44-23 63-4m272 0c23-19 44-18 65 4" fill="none" stroke="#d27d5c" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10" opacity=".8"/>
 </svg>
