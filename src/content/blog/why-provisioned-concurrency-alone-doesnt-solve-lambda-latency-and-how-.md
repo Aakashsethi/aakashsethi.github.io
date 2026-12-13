@@ -3,7 +3,7 @@ title: "Why provisioned concurrency alone doesn’t solve Lambda latency and how
 date: 2026-09-20 16:32:33 +0000
 categories: ["AWS & Cloud"]
 tags: [aws, lambda, lambda@edge, cloudfront, serverless, performance]
-image_url: "/public/assets/blog/2026-09-20-why-provisioned-concurrency-alone-doesnt-solve-lambda-latency-and-how-.jpg"
+image_url: "/assets/blog/2026-09-20-why-provisioned-concurrency-alone-doesnt-solve-lambda-latency-and-how-.jpg"
 excerpt: "I show how a production API at Vanguard still suffered unpredictable cold‑start latency despite provisioned concurrency, and walk through the edge‑caching pattern that cut 99th‑percentile response time by 45 %."
 ---
 

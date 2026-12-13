@@ -3,7 +3,7 @@ title: "Why I stop using auto‑ML in production and build deterministic pipelin
 date: 2026-08-30 17:00:46 +0000
 categories: ["AI Engineering"]
 tags: [ai engineering, ml ops, auto‑ml, deterministic pipelines, production systems]
-image_url: "/public/assets/blog/2026-08-30-why-i-stop-using-automl-in-production-and-build-deterministic-pipeline.jpg"
+image_url: "/assets/blog/2026-08-30-why-i-stop-using-automl-in-production-and-build-deterministic-pipeline.jpg"
 excerpt: "I explain how one‑click model builders hide technical debt, share a Vanguard credit‑risk case study, and give a concrete, three‑step plan to replace auto‑ML components this week."
 ---
 

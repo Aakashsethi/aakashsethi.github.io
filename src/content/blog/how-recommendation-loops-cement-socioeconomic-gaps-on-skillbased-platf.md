@@ -3,7 +3,7 @@ title: "How recommendation loops cement socioeconomic gaps on skill‑based plat
 date: 2026-09-06 15:51:32 +0000
 categories: ["Society & Tech"]
 tags: [society, technology, ai ethics, career platforms, bias mitigation]
-image_url: "/public/assets/blog/2026-09-06-how-recommendation-loops-cement-socioeconomic-gaps-on-skillbased-platf.jpg"
+image_url: "/assets/blog/2026-09-06-how-recommendation-loops-cement-socioeconomic-gaps-on-skillbased-platf.jpg"
 excerpt: "I expose how the feedback loops in AI‑driven career recommendation systems reproduce class bias, illustrate it with production data from Tnufa.ai, and propose concrete steps to audit and break the cycle this week."
 ---
 

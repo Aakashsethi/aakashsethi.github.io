@@ -3,7 +3,7 @@ title: "Feature drift is silently killing production ML models"
 date: 2026-11-01 18:09:27 +0000
 categories: ["AI Engineering"]
 tags: [ai engineering, mlops, feature stores, data drift, production systems]
-image_url: "/public/assets/blog/2026-11-01-feature-drift-is-silently-killing-production-ml-models.jpg"
+image_url: "/assets/blog/2026-11-01-feature-drift-is-silently-killing-production-ml-models.jpg"
 excerpt: "I show how unnoticed changes in data features erode model performance and how systematic feature versioning and monitoring can stop the bleed."
 ---
 

@@ -3,7 +3,7 @@ title: "Why serverless pricing can hide costly concurrency pitfalls"
 date: 2026-10-18 16:10:32 +0000
 categories: ["AWS & Cloud"]
 tags: [aws, lambda, cost optimization, serverless, cloud architecture, performance]
-image_url: "/public/assets/blog/2026-10-18-why-serverless-pricing-can-hide-costly-concurrency-pitfalls.jpg"
+image_url: "/assets/blog/2026-10-18-why-serverless-pricing-can-hide-costly-concurrency-pitfalls.jpg"
 excerpt: "I dissect a real Lambda cold‑start that added $12,000 to a monthly bill, expose hidden concurrency costs, and give a concrete audit checklist you can run this week."
 ---
 

@@ -33,6 +33,10 @@ function postDescription(post) {
   return text.slice(0, sentenceEnd > 120 ? sentenceEnd + 1 : 237).trimEnd() + (sentenceEnd > 120 ? '' : '…');
 }
 
+function postImage(post) {
+  return post.data.cover_image || post.data.image_url;
+}
+
 // Group posts by year for a magazine-style index.
 const byYear = new Map<number, typeof posts>();
 for (const p of posts) {
@@ -68,9 +72,19 @@ const years = [...byYear.keys()].sort((a, b) => b - a);
           {byYear.get(year)!.map(post => {
             const cat = post.data.categories?.[0];
             const description = postDescription(post);
+            const image = postImage(post);
             return (
               <li class="post-row">
                 <a class="post-link" href={postUrl(post)}>
+                  {image && (
+                    <img
+                      class="post-image"
+                      src={image}
+                      alt={post.data.cover_image_alt || `${post.data.title} cover image`}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                   <p class="post-kicker">
                     {cat && <span class="post-cat">{cat}</span>}
                     {cat && <span class="post-dot">·</span>}
@@ -133,6 +147,15 @@ const years = [...byYear.keys()].sort((a, b) => b - a);
     padding: 32px 0;
     text-decoration: none; color: inherit;
     transition: opacity 150ms;
+  }
+  .post-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 0 0 24px;
+    background: var(--ink-100);
   }
   .post-link:hover { opacity: 1; }
   .post-link:hover .post-title { color: var(--signal-700); }

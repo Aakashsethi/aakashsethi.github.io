@@ -34,6 +34,16 @@ const fmtDate = (d) => d.toLocaleDateString('en-US', {
       </p>
       <h1 class="post-h1">{post.data.title}</h1>
       {post.data.excerpt && <p class="post-lede">{post.data.excerpt}</p>}
+      {(post.data.cover_image || post.data.image_url) && (
+        <figure class="post-cover">
+          <img
+            src={post.data.cover_image || post.data.image_url}
+            alt={post.data.cover_image_alt || `${post.data.title} cover image`}
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      )}
 
       <div class="post-listen" data-listen>
         <button type="button" class="listen-btn" data-listen-toggle aria-live="polite">
@@ -155,6 +165,15 @@ const fmtDate = (d) => d.toLocaleDateString('en-US', {
     font-family: var(--font-editorial); font-optical-sizing: auto; font-style: italic;
     font-size: 22px; line-height: 1.45; color: var(--ink-700); margin: 0;
     font-weight: 400;
+  }
+  .post-cover { margin: 32px 0 0; }
+  .post-cover img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    background: var(--ink-100);
   }
 
   .post-listen {
