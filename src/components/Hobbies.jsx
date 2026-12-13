@@ -12,6 +12,14 @@ const MOMENTS = [
   },
   {
     type: 'photo',
+    id: 'sports',
+    src: '/assets/photos/sport-in-motion.svg',
+    label: 'An original illustration of gymnastics, swimming and table tennis',
+    location: 'In motion',
+    layout: 'personal-story--wide personal-image--illustration',
+  },
+  {
+    type: 'photo',
     id: 'branches',
     src: '/assets/photos/branches.jpg',
     label: 'Bare branches against a winter sky',
@@ -19,10 +27,10 @@ const MOMENTS = [
   },
   {
     type: 'story',
-    id: 'gymnastics',
-    eyebrow: 'ARTISTIC GYMNASTICS',
-    title: 'A big part of growing up',
-    body: 'I trained in artistic gymnastics at the national level. The sport still has a special place in my life.',
+    id: 'sports-story',
+    eyebrow: 'MOVING',
+    title: 'A few different ways to move',
+    body: 'I trained nationally in artistic gymnastics, swam the 200m backstroke and 800m freestyle at state level, and played table tennis too. They were all just different ways I liked spending my time.',
   },
   {
     type: 'story',
@@ -39,25 +47,11 @@ const MOMENTS = [
     location: 'New Jersey',
   },
   {
-    type: 'story',
-    id: 'swimming',
-    eyebrow: 'SWIMMING',
-    title: 'Backstroke and freestyle',
-    body: 'I competed at state level in the 200m backstroke and 800m freestyle.',
-  },
-  {
     type: 'photo',
     id: 'beach',
     src: '/assets/photos/beach-pier.jpg',
     label: 'A quiet morning at the shore',
     location: 'New Jersey shore',
-  },
-  {
-    type: 'story',
-    id: 'table-tennis',
-    eyebrow: 'TABLE TENNIS',
-    title: 'Still love a quick game',
-    body: 'I also played table tennis at state level. It is a sport I still enjoy.',
   },
   {
     type: 'photo',

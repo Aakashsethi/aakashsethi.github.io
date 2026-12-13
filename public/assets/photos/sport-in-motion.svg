@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Sport in motion</title>
+  <desc id="description">An original editorial illustration of artistic gymnastics, swimming, and table tennis.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4eee3"/>
+      <stop offset="1" stop-color="#e4ece7"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#75b9bc"/>
+      <stop offset="1" stop-color="#2f737f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#paper)"/>
+  <circle cx="78" cy="67" r="95" fill="#e9c786" opacity=".27"/>
+  <circle cx="1115" cy="410" r="150" fill="#e1a383" opacity=".18"/>
+  <path d="M66 340c124-52 206-42 307-7s177 28 270-8 180-52 285-20 142 47 206 30v145H66z" fill="#dde7dd"/>
+  <path d="M79 365c117-40 207-29 304 4s176 24 264-8 186-49 285-19 143 43 198 30" fill="none" stroke="#fff" stroke-width="4" opacity=".68"/>
+  <path d="M78 395c117-40 207-29 304 4s176 24 264-8 186-49 285-19 143 43 198 30" fill="none" stroke="#b8cdbf" stroke-width="3" opacity=".85"/>
+
+  <g aria-label="Artistic gymnastics">
+    <circle cx="210" cy="130" r="91" fill="#e7c77f" opacity=".54"/>
+    <path d="M96 276h251" stroke="#785c45" stroke-width="12" stroke-linecap="round"/>
+    <path d="M120 293h209" stroke="#a98158" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="218" cy="112" r="17" fill="#292d3a"/>
+    <path d="M216 136c-17 17-28 37-30 58l-19 23m49-80 32 27 35-2m-81-1-30-13-34-33m90 47 31 37 34 31m-67-28-19 32-37 25" fill="none" stroke="#292d3a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M123 94c27-24 64-37 101-36" fill="none" stroke="#d27d5c" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+  </g>
+
+  <g aria-label="Swimming">
+    <ellipse cx="591" cy="195" rx="134" ry="113" fill="#8fc2b8" opacity=".55"/>
+    <path d="M467 249c51-21 99-21 147 0s97 21 145 0" fill="none" stroke="url(#water)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M476 292c48-17 91-17 136 0s89 17 136 0" fill="none" stroke="#4f9296" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+    <circle cx="572" cy="166" r="17" fill="#292d3a"/>
+    <path d="M589 176c31 3 62 12 89 26l31 17m-92-31-16 29-34 10m53-24-29-26-44-11" fill="none" stroke="#292d3a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M524 116c30-23 80-30 122-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  </g>
+
+  <g aria-label="Table tennis">
+    <circle cx="935" cy="151" r="102" fill="#e8b19a" opacity=".5"/>
+    <path d="M815 281h277" stroke="#586b75" stroke-width="8" stroke-linecap="round"/>
+    <path d="M954 260v54m-104-5h209" stroke="#586b75" stroke-width="7" stroke-linecap="round"/>
+    <path d="M843 280v-58h222v58" fill="#6ba6a2" opacity=".78"/>
+    <path d="M954 223v61" stroke="#f4eee3" stroke-width="4" stroke-dasharray="5 6"/>
+    <circle cx="896" cy="105" r="16" fill="#292d3a"/>
+    <path d="M894 126c-8 19-9 37-2 54l-14 35m17-85 38 14 26 28m-70 8 38 13 22 32m-54-45-37 15-24 30" fill="none" stroke="#292d3a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M971 164l34-29 29 34-34 29z" fill="#d27d5c" stroke="#292d3a" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="1048" cy="112" r="9" fill="#f3cf75"/>
+    <path d="M1023 108c-9-13-18-19-30-21" fill="none" stroke="#d27d5c" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+  </g>
+
+  <g fill="#4a5558" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">
+    <text x="210" y="431" text-anchor="middle">GYMNASTICS</text>
+    <text x="591" y="431" text-anchor="middle">SWIMMING</text>
+    <text x="935" y="431" text-anchor="middle">TABLE TENNIS</text>
+  </g>
+  <path d="M392 220c24-22 44-23 63-4m272 0c23-19 44-18 65 4" fill="none" stroke="#d27d5c" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10" opacity=".8"/>
+</svg>
