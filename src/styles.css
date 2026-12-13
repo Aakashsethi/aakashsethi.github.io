@@ -412,6 +412,17 @@ section { padding: 0 0 var(--sp-24); }
   transition: border-color 120ms;
 }
 .recipe-card:hover { border-color: var(--ink-950); }
+.recipe-card--text {
+  color: var(--fg);
+  font: inherit;
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+}
+.recipe-card--text:focus-visible {
+  outline: 2px solid var(--signal-500);
+  outline-offset: 2px;
+}
 .recipe-card .name { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
 .recipe-card .meta { font-family: var(--font-mono); font-size: 11px; color: var(--fg-muted); display: flex; gap: 12px; }
 
@@ -1068,6 +1079,14 @@ section { padding: 0 0 var(--sp-24); }
   display: inline-flex; align-items: center;
   margin-bottom: var(--sp-8);
   letter-spacing: -0.01em;
+}
+.mobile-nav-note {
+  color: var(--fg-muted);
+  font-family: var(--font-editorial);
+  font-size: 16px;
+  line-height: 1.5;
+  margin: calc(var(--sp-6) * -1) 0 var(--sp-6);
+  max-width: 24ch;
 }
 .mobile-nav a {
   color: var(--fg);
