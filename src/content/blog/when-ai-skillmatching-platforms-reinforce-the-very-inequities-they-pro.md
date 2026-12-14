@@ -3,7 +3,7 @@ title: "When AI skill‑matching platforms reinforce the very inequities they pr
 date: 2026-12-14 04:00:31 +0000
 categories: ["Society & Tech"]
 tags: [ai, skill matching, labor market, bias, data ethics, software engineering]
-image_url: "/public/assets/blog/2026-12-14-when-ai-skillmatching-platforms-reinforce-the-very-inequities-they-pro.jpg"
+image_url: "/assets/blog/2026-12-14-when-ai-skillmatching-platforms-reinforce-the-very-inequities-they-pro.jpg"
 excerpt: "I show how data pipelines, feedback loops, and design choices let AI‑driven skill platforms widen opportunity gaps, and I give a concrete audit you can run this week."
 ---
 
