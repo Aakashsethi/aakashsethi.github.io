@@ -17,7 +17,6 @@ identity, product schema hangs off the person.
 | `_config.yml` | Site title, description, `default_og_image`, `og_site_name`, plugin list, front-matter defaults for posts. |
 | `Gemfile` | Adds `jekyll-seo-tag` and `jekyll-sitemap` gems. |
 | `src/layouts/Base.astro` | Site-wide Open Graph and Twitter cards; allows large Google image previews and declares the square and landscape image dimensions. |
-| `bin/verify-search-image.mjs` | Fails the build if the homepage image, its descriptive alt text, large-preview directive, or square share asset is missing. |
 | `_layouts/single.html` | Post template. Per-post OG image with fallback, BlogPosting + BreadcrumbList JSON-LD, in-page cover `<figure>` for Google Images, lazy Giscus, `site.time` footer year. |
 | `index.html` | Homepage. Person + ProfessionalService + FAQPage + WebSite schema. `PriceSpecification` for the $299 initial consultation. React scripts `defer`. `<noscript>` fallback. |
 | `blog/index.html` | Blog hub. OG + Blog + BreadcrumbList schema. Posts server-rendered as static `<a class="post-row">` so bots see titles in initial HTML. JS enhances search/filter. |
@@ -29,7 +28,7 @@ identity, product schema hangs off the person.
 | `manifest.webmanifest` | PWA manifest. Name = "Aakash Sethi \| Tnufa AI", `theme_color = #0A0B0D`. |
 | `favicon.ico` | Multi-res (16/24/32/48/64) generated from `assets/monogram.svg`. |
 | `assets/icons/` | `icon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — rasterized from the monogram. |
-| `assets/og/aakash-sethi-with-dog-square.jpg` | The 1200×1200 Open Graph image offered as a Google search thumbnail candidate; Google chooses whether to show it. |
+| `assets/og/aakash-sethi-with-dog-square.jpg` | The 1200×1200 Open Graph image used for Google search thumbnail previews. |
 | `assets/og/aakash-sethi-with-dog-wide.jpg` | The 1200×630 landscape image used for Twitter large cards. |
 | `generate_site_images.py` | Local dev tool (gitignored). Portfolio images + `--og-card` mode that generates the background via fal.ai and overlays copy with Pillow. |
 | `scripts/wire_post_images.py` | Matches `assets/posts/*.png` to `_posts/*.md` slugs. Adds `cover_image` + width/height + alt to front matter. Idempotent — skips posts that already have it. |
@@ -59,32 +58,6 @@ cover_image_height: 630
 Posts without `cover_image` fall back to `site.default_og_image`
 (`/assets/og/home-og.jpg`). The layout gracefully skips the in-page `<figure>`
 when `cover_image` is absent.
-
----
-
-## Homepage image and indexing workflow
-
-The homepage photo is server-rendered as an actual `<img>` in the hero, with
-descriptive alt text. Its source is the original portrait in
-`public/assets/ai/aakash-sethi-with-dog.jpg`; the square Open Graph crop and
-wide social card are separate files in `public/assets/og/`.
-
-1. Keep the photo in `public/assets/ai/` and use a descriptive filename and
-   truthful alt text when replacing it.
-2. Run `npm run build`. The build runs `bin/verify-search-image.mjs`, which
-   checks that the rendered homepage includes the photo and alt text, that the
-   `max-image-preview:large` directive is present, and that the square share
-   image is copied to the output.
-3. Push to `main`. The `Deploy Astro to GitHub Pages` workflow builds and
-   publishes the site.
-4. Confirm the homepage and image URLs load publicly:
-   `https://aakashsethi.github.io/` and
-   `https://aakashsethi.github.io/assets/ai/aakash-sethi-with-dog.jpg`.
-5. In Search Console, inspect `https://aakashsethi.github.io/`, run **Test live
-   URL**, and choose **Request indexing** if the live test succeeds.
-6. Recheck URL Inspection later for crawl/index status. Google may still choose
-   a different image or no thumbnail; Open Graph metadata and the
-   `max-image-preview` directive do not guarantee a Google Search thumbnail.
 
 ---
 

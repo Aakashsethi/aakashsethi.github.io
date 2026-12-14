@@ -42,12 +42,8 @@ function pageFromHash() {
 }
 
 function App() {
-  const [page, setPage] = useState('home');
+  const [page, setPage] = useState(pageFromHash);
   const [openProj, setOpenProj] = useState(null);
-
-  useEffect(() => {
-    setPage(pageFromHash());
-  }, []);
 
   useEffect(() => {
     if (window.lucide) window.lucide.createIcons();
