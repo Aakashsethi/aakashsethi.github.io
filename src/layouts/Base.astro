@@ -22,6 +22,7 @@ import SiteFooter from '../components/SiteFooter.astro';
 <title>{title}</title>
 <meta name="description" content={description} />
 <meta name="author" content="Aakash Sethi" />
+<meta name="robots" content="max-image-preview:large" />
 <meta name="theme-color" content="#0A0B0D" />
 <link rel="canonical" href={Astro.url.href} />
 <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -33,11 +34,15 @@ import SiteFooter from '../components/SiteFooter.astro';
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:image" content="https://aakashsethi.github.io/assets/og/home-og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Aakash Sethi — Founder of Tnufa AI" />
 <meta property="og:url" content={Astro.url.href} />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content="https://aakashsethi.github.io/assets/og/home-og.jpg" />
+<meta name="twitter:image:alt" content="Aakash Sethi — Founder of Tnufa AI" />
 <script src="https://unpkg.com/lucide@0.395.0/dist/umd/lucide.min.js" is:inline defer></script>
 <script is:inline>
   window.SITE_CONFIG = {

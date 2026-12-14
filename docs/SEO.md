@@ -16,6 +16,7 @@ identity, product schema hangs off the person.
 | --- | --- |
 | `_config.yml` | Site title, description, `default_og_image`, `og_site_name`, plugin list, front-matter defaults for posts. |
 | `Gemfile` | Adds `jekyll-seo-tag` and `jekyll-sitemap` gems. |
+| `src/layouts/Base.astro` | Site-wide Open Graph and Twitter cards; allows large Google image previews and declares the 1200×630 share image dimensions. |
 | `_layouts/single.html` | Post template. Per-post OG image with fallback, BlogPosting + BreadcrumbList JSON-LD, in-page cover `<figure>` for Google Images, lazy Giscus, `site.time` footer year. |
 | `index.html` | Homepage. Person + ProfessionalService + FAQPage + WebSite schema. `PriceSpecification` for the $299 initial consultation. React scripts `defer`. `<noscript>` fallback. |
 | `blog/index.html` | Blog hub. OG + Blog + BreadcrumbList schema. Posts server-rendered as static `<a class="post-row">` so bots see titles in initial HTML. JS enhances search/filter. |
