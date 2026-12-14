@@ -11,27 +11,40 @@ function Hero({ onNav }) {
         alt=""
         aria-hidden="true"
       />
-      <div className="hero-inner">
-        <KineticTitle
-          text="I build systems that ship"
-          className="hero-title"
-          accentDot
-        />
-        <p className="hero-lede">
-          Five years shipping at Vanguard, Mercedes-Benz Financial Services, and Burpez. I work on LLM apps, RAG pipelines, and agentic architectures — and coach engineers into senior roles.
-        </p>
-        <div className="hero-ctas">
-          <MagneticLink
-            href="#"
-            className="btn btn-primary"
-            onClick={(e)=>{e.preventDefault(); onNav('work');}}
-          >
-            See the work <span className="arr">→</span>
-          </MagneticLink>
-          <MagneticLink href="/blog/" className="btn btn-ghost">
-            Read writing <span className="arr">→</span>
-          </MagneticLink>
+      <div className="hero-search-layout">
+        <div className="hero-inner">
+          <KineticTitle
+            text="I build systems that ship"
+            className="hero-title"
+            accentDot
+          />
+          <p className="hero-lede">
+            Five years shipping at Vanguard, Mercedes-Benz Financial Services, and Burpez. I work on LLM apps, RAG pipelines, and agentic architectures — and coach engineers into senior roles.
+          </p>
+          <div className="hero-ctas">
+            <MagneticLink
+              href="#"
+              className="btn btn-primary"
+              onClick={(e)=>{e.preventDefault(); onNav('work');}}
+            >
+              See the work <span className="arr">→</span>
+            </MagneticLink>
+            <MagneticLink href="/blog/" className="btn btn-ghost">
+              Read writing <span className="arr">→</span>
+            </MagneticLink>
+          </div>
         </div>
+        <figure className="hero-profile">
+          <img
+            src="/assets/ai/aakash-sethi-with-dog.jpg"
+            alt="Aakash Sethi with his dog on a beach"
+            width="1125"
+            height="2000"
+            loading="eager"
+            fetchPriority="high"
+          />
+          <figcaption>Aakash Sethi with his dog</figcaption>
+        </figure>
       </div>
     </section>
   );
