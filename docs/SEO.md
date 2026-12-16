@@ -26,10 +26,10 @@ identity, product schema hangs off the person.
 | `sitemap-images.xml` | Iterates posts with `cover_image` and emits `<image:image>` entries (Google Image sitemap 1.1 spec). Home + `/blog/` are hard-coded. |
 | `robots.txt` | Allows all reputable crawlers including AI training bots (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot, Applebot-Extended). Points at both sitemaps. |
 | `manifest.webmanifest` | PWA manifest. Name = "Aakash Sethi \| Tnufa AI", `theme_color = #0A0B0D`. |
-| `favicon.ico` | Multi-res (16/24/32/48/64) generated from `assets/monogram.svg`. |
-| `assets/icons/` | `icon-32.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — rasterized from the monogram. |
-| `assets/og/aakash-sethi-with-dog-square.jpg` | The 1200×1200 Open Graph image used for Google search thumbnail previews. |
-| `assets/og/aakash-sethi-with-dog-wide.jpg` | The 1200×630 landscape image used for Twitter large cards. |
+| `favicon.ico` | Multi-res (16/24/32/48/64) generated from `public/assets/og/aakash-sethi-with-dog-square.jpg`. |
+| `public/assets/icons/` | `icon-32.png`, `icon-48.png`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` — generated from the portrait. |
+| `public/assets/og/aakash-sethi-with-dog-square.jpg` | The 1200×1200 Open Graph image used in site-wide previews and as the source for favicon/app icons. Google may choose it for search image previews. |
+| `public/assets/og/aakash-sethi-with-dog-wide.jpg` | The 1200×630 landscape image used for Twitter large cards. |
 | `generate_site_images.py` | Local dev tool (gitignored). Portfolio images + `--og-card` mode that generates the background via fal.ai and overlays copy with Pillow. |
 | `scripts/wire_post_images.py` | Matches `assets/posts/*.png` to `_posts/*.md` slugs. Adds `cover_image` + width/height + alt to front matter. Idempotent — skips posts that already have it. |
 
@@ -107,17 +107,8 @@ grep -E 'og:image|BlogPosting|BreadcrumbList' \
 grep -c 'class="post-row"' _site/blog/index.html
 ```
 
-### Regenerate favicon set (only if the monogram changes)
-```bash
-mkdir -p assets/icons
-rsvg-convert -w 32  -h 32  assets/monogram.svg -o assets/icons/icon-32.png
-rsvg-convert -w 180 -h 180 assets/monogram.svg -o assets/icons/apple-touch-icon.png
-rsvg-convert -w 192 -h 192 assets/monogram.svg -o assets/icons/icon-192.png
-rsvg-convert -w 512 -h 512 assets/monogram.svg -o assets/icons/icon-512.png
-magick assets/icons/icon-32.png -define icon:auto-resize=16,24,32,48,64 favicon.ico
-```
-
-Requires Homebrew: `brew install librsvg imagemagick`.
+The checked-in favicon and app-icon renditions use the square image
+`public/assets/og/aakash-sethi-with-dog-square.jpg`.
 
 ---
 
@@ -245,9 +236,9 @@ update BOTH `consulting.html` (visible + JSON-LD) AND `index.html`
   Add a JSON-LD block on `index.html` under `ProfessionalService.aggregateRating`
   AND on `consulting.html` under `Service.aggregateRating`. The dashed
   placeholder box in `consulting.html` is where the visible quotes go.
-- **Real portrait** — `assets/ai/aakash-sethi-ai-engineer-nj.jpg` may still be
-  a fal-generated silhouette. Drop a real headshot at that path and re-run
-  `python3 generate_site_images.py --og-card --force` to refresh the share card.
+- **Portrait** — `public/assets/og/aakash-sethi-with-dog-square.jpg` is the
+  selected image for site-wide previews and app/browser icons. Replace it and
+  regenerate its icon renditions if the portrait changes.
 - **Homepage hero copy rewrite** — React components still say "portfolio".
   For the founder→product positioning to land above the fold, edit
   `ui_kits/portfolio/Hero.jsx` to lead with "Aakash Sethi / Founder of
