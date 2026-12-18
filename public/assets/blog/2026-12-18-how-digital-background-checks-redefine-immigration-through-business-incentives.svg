@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Digital background checks and immigration</title>
+  <desc id="description">A diagram linking internet history, bank records, and an immigration decision through a business review system.</desc>
+  <rect width="1200" height="630" fill="#F6F6F4"/>
+
+  <g font-family="Inter, Arial, sans-serif" fill="#0A0B0D">
+    <text x="72" y="92" font-family="monospace" font-size="22" letter-spacing="4">SYSTEM REVIEW / 01</text>
+  </g>
+
+  <g stroke="#0A0B0D" stroke-width="3" fill="none">
+    <rect x="72" y="150" width="292" height="340" rx="8"/>
+    <rect x="454" y="150" width="292" height="340" rx="8"/>
+    <rect x="836" y="150" width="292" height="340" rx="8"/>
+  </g>
+
+  <g stroke="#F5A524" stroke-width="10" fill="none" stroke-linecap="square">
+    <line x1="364" y1="320" x2="454" y2="320"/>
+    <line x1="746" y1="320" x2="836" y2="320"/>
+  </g>
+
+  <g fill="#0A0B0D">
+    <circle cx="218" cy="238" r="52"/>
+    <path d="M124 410c8-74 54-112 94-112s86 38 94 112z"/>
+  </g>
+
+  <g stroke="#F6F6F4" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M560 246h80"/>
+    <path d="M560 282h80"/>
+    <path d="M560 318h80"/>
+    <path d="M560 354h80"/>
+  </g>
+
+  <g stroke="#0A0B0D" stroke-width="5" fill="none">
+    <rect x="498" y="210" width="204" height="180" rx="4"/>
+    <path d="M528 438h144"/>
+  </g>
+
+  <g fill="#F5A524">
+    <circle cx="982" cy="320" r="92"/>
+  </g>
+  <g fill="#0A0B0D" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <text x="982" y="302" font-size="26" font-weight="700">DECISION</text>
+    <text x="982" y="340" font-size="44" font-weight="800">?</text>
+  </g>
+
+  <g fill="#0A0B0D" font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <text x="218" y="462" font-size="24" font-weight="700">INTERNET HISTORY</text>
+    <text x="600" y="462" font-size="24" font-weight="700">FINANCIAL RECORD</text>
+    <text x="982" y="462" font-size="24" font-weight="700">IMMIGRATION STATUS</text>
+  </g>
+
+  <g font-family="monospace" fill="#0A0B0D">
+    <text x="72" y="552" font-size="18" letter-spacing="2">SOURCE</text>
+    <text x="454" y="552" font-size="18" letter-spacing="2">WEIGHT</text>
+    <text x="836" y="552" font-size="18" letter-spacing="2">CONSEQUENCE</text>
+  </g>
+
+  <line x1="72" y1="566" x2="1128" y2="566" stroke="#0A0B0D" stroke-width="2"/>
+  <rect x="72" y="582" width="46" height="8" fill="#F5A524"/>
+</svg>

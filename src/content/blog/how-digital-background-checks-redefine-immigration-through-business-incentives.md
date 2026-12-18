@@ -5,6 +5,8 @@ date: 2026-12-18
 categories: ["Society & Tech"]
 tags: [immigration, privacy, digital identity, compliance, risk, business]
 excerpt: "Looking at someone's internet history and financial position is not just a screening decision. It is a business process with data sources, incentives, automated rules, and consequences for who gets to participate."
+cover_image: /assets/blog/2026-12-18-how-digital-background-checks-redefine-immigration-through-business-incentives.svg
+cover_image_alt: "A digital identity record, financial balance, and immigration status connected through an amber review path"
 ---
 
 ## A background check has become a business system
